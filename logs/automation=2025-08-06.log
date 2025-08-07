@@ -1,0 +1,46 @@
+16:50:50.912 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ********
+16:50:52.795 [main] INFO  testCases.TC002_LoginTest - **********  Finished TC002_LoginTest*********
+17:04:57.203 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Shailesh Kalgapure\Desktop\Automationwebdriver\OpencartV121\grid-docker.xml
+
+17:04:59.606 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+17:05:00.137 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+17:05:02.819 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed due to: element click intercepted: Element is not clickable at point (1039, 770)
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.26'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d7b54cb03fe57cd91cbdb92765daa785, clickElement {id=f.C85B9D5E992BCEE7A3607085890332A9.d.8525B863DD18C3AB43EB88BAC765E728.e.92}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\SHAILE~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58754}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58754/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d7b54cb03fe57cd91cbdb92765daa785)] -> xpath: //button[normalize-space()='Continue']]
+Session ID: d7b54cb03fe57cd91cbdb92765daa785
+17:05:05.455 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ********
+17:05:06.897 [main] INFO  testCases.TC002_LoginTest - **********  Finished TC002_LoginTest*********
+17:08:26.967 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Shailesh Kalgapure\Desktop\Automationwebdriver\OpencartV121\grid-docker.xml
+
+17:08:29.742 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+17:08:30.364 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+17:08:32.221 [main] INFO  testCases.TC001_AccountRegistrationTest - validated Expected Message
+17:08:32.860 [main] INFO  testCases.TC001_AccountRegistrationTest - Actual confirmation message: Your Account Has Been Created!
+17:08:32.864 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** Finished TC001_AccountRegistrationTest************
+17:08:34.502 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ********
+17:08:35.798 [main] INFO  testCases.TC002_LoginTest - **********  Finished TC002_LoginTest*********
+17:09:08.057 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Shailesh Kalgapure\Desktop\Automationwebdriver\OpencartV121\grid-docker.xml
+
+17:09:10.945 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+17:09:11.567 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+17:09:12.462 [main] INFO  testCases.TC001_AccountRegistrationTest - validated Expected Message
+17:09:13.040 [main] INFO  testCases.TC001_AccountRegistrationTest - Actual confirmation message: Your Account Has Been Created!
+17:09:13.042 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** Finished TC001_AccountRegistrationTest************
+17:09:14.780 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ********
+17:09:16.009 [main] INFO  testCases.TC002_LoginTest - **********  Finished TC002_LoginTest*********
+17:09:23.636 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+17:09:24.224 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+17:09:24.483 [main] INFO  testCases.TC001_AccountRegistrationTest - validated Expected Message
+17:09:25.025 [main] INFO  testCases.TC001_AccountRegistrationTest - Actual confirmation message: Your Account Has Been Created!
+17:09:25.025 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** Finished TC001_AccountRegistrationTest************
+17:09:33.124 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ********
+17:09:34.377 [main] INFO  testCases.TC002_LoginTest - **********  Finished TC002_LoginTest*********
+23:20:04.093 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************

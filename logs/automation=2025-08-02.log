@@ -1,0 +1,40 @@
+23:06:53.322 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@14bf57b2: 59 ms
+23:06:53.328 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@1fde4f40: 1 ms
+23:06:53.335 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@344426bf: 6 ms
+23:06:53.341 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@314c8b4a: 6 ms
+23:06:53.346 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7d0cc890: 5 ms
+23:06:53.346 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@49293b43: 0 ms
+23:42:00.491 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Shailesh Kalgapure\Desktop\Automationwebdriver\OpencartV121\master.xml
+
+23:42:02.884 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+23:42:03.387 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+23:42:04.834 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed due to: element click intercepted: Element is not clickable at point (961, 846)
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.26'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0cf698ed53372d5063e74f44c49c4c83, clickElement {id=f.DD11A5C0A8136600E41D657F7DADC385.d.475E2671C2557E77A539DEE8BB279A38.e.84}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\SHAILE~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57037}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57037/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (0cf698ed53372d5063e74f44c49c4c83)] -> xpath: //input[@name='agree']]
+Session ID: 0cf698ed53372d5063e74f44c49c4c83
+23:42:31.739 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Shailesh Kalgapure\Desktop\Automationwebdriver\OpencartV121\master.xml
+
+23:42:33.507 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+23:42:33.959 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+23:42:35.477 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed due to: element click intercepted: Element is not clickable at point (961, 846)
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.26'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0475014797fdd223ce575716b4b9f052, clickElement {id=f.830B2969993B949A9E22E718C23A959F.d.851103E9D4016F5553A1066A4C39D951.e.84}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\SHAILE~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57068}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57068/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (0475014797fdd223ce575716b4b9f052)] -> xpath: //input[@name='agree']]
+Session ID: 0475014797fdd223ce575716b4b9f052
+23:44:01.329 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Shailesh Kalgapure\Desktop\Automationwebdriver\OpencartV121\master.xml
+
+23:44:03.001 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+23:44:03.495 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+23:44:07.050 [main] INFO  testCases.TC001_AccountRegistrationTest - validated Expected Message

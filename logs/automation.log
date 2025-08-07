@@ -1,0 +1,20 @@
+23:20:05.372 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+23:20:06.609 [main] INFO  testCases.TC001_AccountRegistrationTest - validated Expected Message
+23:20:08.371 [main] INFO  testCases.TC001_AccountRegistrationTest - Actual confirmation message: Your Account Has Been Created!
+23:20:08.378 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** Finished TC001_AccountRegistrationTest************
+23:20:13.026 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ********
+23:20:15.476 [main] INFO  testCases.TC002_LoginTest - **********  Finished TC002_LoginTest*********
+16:11:19.925 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+16:11:21.662 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+16:11:23.798 [main] INFO  testCases.TC001_AccountRegistrationTest - validated Expected Message
+16:11:26.063 [main] INFO  testCases.TC001_AccountRegistrationTest - Actual confirmation message: Your Account Has Been Created!
+16:11:26.070 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** Finished TC001_AccountRegistrationTest************
+16:11:29.672 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ********
+16:11:33.290 [main] INFO  testCases.TC002_LoginTest - **********  Finished TC002_LoginTest*********
+16:30:22.864 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** starting TC001_AccountRegistrationTest************
+16:30:23.449 [main] INFO  testCases.TC001_AccountRegistrationTest - proving Customer details.....
+16:30:26.270 [main] INFO  testCases.TC001_AccountRegistrationTest - validated Expected Message
+16:30:26.776 [main] INFO  testCases.TC001_AccountRegistrationTest - Actual confirmation message: Your Account Has Been Created!
+16:30:26.779 [main] INFO  testCases.TC001_AccountRegistrationTest - *********** Finished TC001_AccountRegistrationTest************
+16:30:28.393 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ********
+16:30:29.539 [main] INFO  testCases.TC002_LoginTest - **********  Finished TC002_LoginTest*********
